@@ -1,0 +1,51 @@
+
+script:
+  halloween_select_on:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "o"
+  halloween_select_off:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "k"
+
+  halloween_select_s:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "s"
+  halloween_select_ns:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "S"
+
+  halloween_select_random:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "r"
+  halloween_select_1:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "1"
+  halloween_select_2:
+    sequence:
+      - service: mqtt.publish
+        data:
+          topic: "home/halloween/cmd"
+          payload: "2"
+
+mqtt:
+  sensor:
+    - name: "track halloween topic"
+      state_topic: "home/halloween/cmd"

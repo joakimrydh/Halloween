@@ -1,0 +1,35 @@
+title: Halloween
+icon: mdi:halloween
+type: entities
+show_header_toggle: false
+entities:
+  - entity: sensor.track_halloween_topic
+    name: "Last command sent to \"home/halloween/cmd\""
+  - type: section
+
+  - entity: script.halloween_select_on
+    name: "on"
+  - entity: script.halloween_select_off
+    name: "off"
+  - type: section
+
+  - entity: script.halloween_select_s
+    name: "stealth"
+  - entity: script.halloween_select_ns
+    name: "NOT stealth"
+  - type: section
+
+  - entity: script.halloween_select_random
+    name: "Random"
+  - entity: script.halloween_select_1
+    name: "1"
+  - entity: script.halloween_select_2
+    name: "2"
+  - entity: script.halloween_select_3
+    name: "3"
+  - entity: script.halloween_select_4
+    name: "4"
+  - entity: script.halloween_select_5
+    name: "5"
+  - entity: script.halloween_select_6
+    name: "6"
